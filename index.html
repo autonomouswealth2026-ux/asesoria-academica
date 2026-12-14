@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carlos Miguel Valdés Rodríguez — Asesoría académica en psicología</title>
+<meta name="description" content="Asesoría metodológica, edición académica APA 7, auditoría de citas y análisis cualitativo para tesis y artículos en psicología y ciencias sociales.">
+<style>
+:root{
+  --paper:#f7f3ea; --paper2:#efe7d7; --ink:#1c2430; --muted:#5b6572;
+  --accent:#9a6a1f; --accent2:#6e4a0e; --line:#d8cdb6; --card:#fffdf7;
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+  --sans:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:var(--serif);background:var(--paper);color:var(--ink);line-height:1.65}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header{padding:28px 0 8px}
+.kicker{font-family:var(--sans);letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:var(--accent2)}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;font-weight:normal;margin:16px 0 18px;max-width:760px}
+h1 .hl{color:var(--accent2);border-bottom:3px solid var(--line)}
+.lead{font-size:19px;color:var(--muted);max-width:680px}
+.person{display:flex;gap:18px;align-items:center;margin:34px 0 8px}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--card);box-shadow:0 2px 14px rgba(28,36,48,.18)}
+.person .name{font-size:20px}
+.person .role{font-family:var(--sans);font-size:13.5px;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.badge{font-family:var(--sans);font-size:12.5px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 13px;color:var(--ink)}
+.badge b{color:var(--ink)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 10px}
+.cta{display:inline-block;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:600;text-decoration:none;padding:15px 30px;border-radius:8px;transition:transform .18s ease,background .18s ease}
+.cta:hover{background:var(--accent2);transform:translateY(-1px)}
+.cta.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+section{padding:52px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:16px;border-top:2px solid var(--ink);padding-top:18px;margin-bottom:26px}
+.sec-num{font-family:var(--sans);font-size:12px;letter-spacing:.2em;color:var(--accent2)}
+h2{font-size:clamp(24px,3.6vw,32px);font-weight:normal}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(28,36,48,.10)}
+.card h3{font-size:19px;font-weight:normal;margin-bottom:8px}
+.card p{font-size:15px;color:var(--muted)}
+.price{font-family:var(--sans);font-size:13px;margin-top:16px;color:var(--muted)}
+.price b{font-size:21px;color:var(--accent2);font-family:var(--serif)}
+.card.star{border:2px solid var(--accent);position:relative}
+.star-tag{position:absolute;top:-11px;left:20px;background:var(--accent);color:#fff;font-family:var(--sans);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+td,th{padding:13px 16px;border-bottom:1px solid var(--line);text-align:left}
+th{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;font-family:var(--sans);font-weight:600}
+tr:last-child td{border-bottom:none}
+.note{color:var(--muted);font-size:14px;margin-top:12px}
+.timeline{border-left:2px solid var(--line);margin-left:8px;padding-left:28px;display:grid;gap:26px}
+.t-item{position:relative}
+.t-item::before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.t-item h3{font-size:18px;font-weight:normal;margin-bottom:4px}
+.t-item p{font-size:15px;color:var(--muted);max-width:720px}
+.ethics{background:var(--ink);color:var(--paper);border-radius:14px;padding:34px}
+.ethics h2{color:var(--paper)}
+.ethics p{color:#cfd6df;font-size:17px;max-width:720px;margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.step .n{font-family:var(--sans);color:var(--accent2);font-size:12px;letter-spacing:.2em;margin-bottom:8px}
+.step p{font-size:15px;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-size:17px}
+details p{color:var(--muted);font-size:15px;margin-top:10px}
+.final{text-align:left;padding:56px 0 30px}
+footer{border-top:1px solid var(--line);padding:26px 0 110px;font-family:var(--sans);font-size:13.5px;color:var(--muted)}
+footer a{color:var(--accent2)}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;background:rgba(247,243,234,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 18px;display:none;gap:10px}
+.sticky-cta a{flex:1;text-align:center}
+@media(max-width:640px){.sticky-cta{display:flex}header{padding-top:42px}.person img{width:68px;height:68px}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.cta,.card{transition:none}}
+
+.lang-bar{max-width:920px;margin:0 auto;padding:20px 22px 0;display:flex;justify-content:flex-end}
+.lang-toggle{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--card);font-family:var(--sans)}
+.lang-toggle button{border:0;background:transparent;padding:7px 14px;font:600 12.5px var(--sans);color:var(--ink);cursor:pointer}
+.lang-toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="lang-bar"><div class="lang-toggle" role="group" aria-label="Idioma / Language"><button type="button" id="btn-es" aria-pressed="true">ES</button><button type="button" id="btn-en" aria-pressed="false">EN</button></div></div>
+<div class="wrap">
+<div id="lang-es" lang="es">
+<header>
+  <p class="kicker">Asesoría académica · Psicología y ciencias sociales</p>
+  <h1>Tu investigación, <span class="hl">lista para publicar</span>. Escrita por ti, pulida con rigor.</h1>
+  <p class="lead">Acompaño a estudiantes de maestría y doctorado e investigadores noveles en metodología, redacción académica, normas APA 7 y análisis cualitativo. Capítulo a capítulo, con cotización cerrada y entrega con control de cambios.</p>
+  <div class="person">
+    <img src="data:image/jpeg;base64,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" alt="Carlos Miguel Valdés Rodríguez">
+    <div>
+      <p class="name">Carlos Miguel Valdés Rodríguez</p>
+      <p class="role">Estudiante de cuarto año de Psicología · Universidad Central «Marta Abreu» de Las Villas · Santa Clara, Cuba</p>
+    </div>
+  </div>
+  <div class="badges">
+    <span class="badge">Índice académico <b>4,82 / 5</b></span>
+    <span class="badge">Artículo publicado · <b>Revista Visión SY, 2025</b></span>
+    <span class="badge">Investigación en proyecto del <b>Ministerio de Educación Superior de Cuba</b></span>
+    <span class="badge">Miembro de <b>grupo científico estudiantil</b> universitario</span>
+    <span class="badge">Ponente en <b>Evento Internacional de Estudiantes de Psicología</b></span>
+    <span class="badge">Ponente en <b>Congreso Educativo Internacional PGC 2026</b></span>
+  </div>
+  <div class="cta-row">
+    <a class="cta" href="https://wa.me/5354893284?text=Hola%2C%20quiero%20cotizar%20una%20asesor%C3%ADa%20acad%C3%A9mica">Cotizar por WhatsApp</a>
+    <a class="cta ghost" href="#muestra">Muestra gratis de 2 páginas</a>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">01</span><h2>Servicios</h2></div>
+  <div class="grid">
+    <div class="card star"><span class="star-tag">Producto estrella</span><h3>Auditoría de citas y referencias</h3><p>Cada cita comprobada contra su fuente real y contra tu lista de referencias. Detecto referencias inventadas, DOI incorrectos y citas huérfanas: el error que más tesis está tumbando en la era de la IA.</p><p class="price">desde <b>USD 20</b></p></div>
+    <div class="card"><h3>Revisión de capítulo</h3><p>Lectura completa con observaciones de estructura, argumentación, metodología, citas y estilo, en comentarios sobre tu documento.</p><p class="price">desde <b>USD 15</b></p></div>
+    <div class="card"><h3>Formato APA 7 completo</h3><p>Portada, índices, títulos, tablas, figuras, citas y referencias según APA 7 o la guía de tu universidad o revista.</p><p class="price">desde <b>USD 30</b></p></div>
+    <div class="card"><h3>Análisis cualitativo</h3><p>Codificación y categorización de entrevistas y grupos focales con ATLAS.ti, con informe de categorías y citas de apoyo.</p><p class="price">desde <b>USD 60</b></p></div>
+    <div class="card"><h3>Diseño de instrumentos</h3><p>Cuestionarios, escalas y guías de entrevista con revisión de validez de contenido y pilotaje.</p><p class="price">desde <b>USD 40</b></p></div>
+    <div class="card"><h3>Manuscrito para revista</h3><p>Adaptación de tu artículo a las normas de la revista destino, carta de presentación y preparación del envío.</p><p class="price">desde <b>USD 50</b></p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">02</span><h2>Precios de referencia</h2></div>
+  <table>
+    <tr><th>Servicio</th><th>Desde</th></tr>
+    <tr><td>Revisión o corrección de un capítulo</td><td>USD 15</td></tr>
+    <tr><td>Auditoría de citas y referencias</td><td>USD 20</td></tr>
+    <tr><td>Formato APA 7 o normas de tu institución</td><td>USD 30</td></tr>
+    <tr><td>Preparación de manuscrito para revista</td><td>USD 50</td></tr>
+    <tr><td>Análisis cualitativo con ATLAS.ti</td><td>USD 60</td></tr>
+    <tr><td>Acompañamiento de tesis de pregrado, por entregas</td><td>USD 120</td></tr>
+    <tr><td>Acompañamiento de tesis de maestría, por entregas</td><td>USD 250</td></tr>
+  </table>
+  <p class="note">El precio final depende de la extensión, tu avance y la fecha de entrega. Se paga por entregas, 50&nbsp;% por adelantado. Cotización cerrada sin costo, antes de empezar.</p>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">03</span><h2>Trayectoria</h2></div>
+  <div class="timeline">
+    <div class="t-item"><h3>Publicación científica</h3><p>«Competencias socioemocionales, procrastinación académica y autoeficacia percibida en estudiantes universitarios de ingeniería», Revista Visión SY (ISSN 1657-4338, vol. 23, n.º 2, 2025), vinculada al Proyecto Sectorial del Ministerio de Educación Superior «Competencias socioemocionales, creatividad y aptitud verbal de adolescentes y jóvenes: hacia una educación sostenible y de calidad» (PS223LH 001-051). Tres manuscritos más preparados para revistas internacionales, en revisión de coautora y aún no enviados.</p></div>
+    <div class="t-item"><h3>Grupo científico estudiantil</h3><p>Miembro del Grupo de Trabajo Científico Estudiantil «Enseñanza, Aprendizaje y Desarrollo personal en ámbitos educativos», con exposiciones e intercambio con estudiantes y profesores en las semanas de aniversario de la universidad.</p></div>
+    <div class="t-item"><h3>Proyectos de investigación</h3><p>Estuve vinculado al grupo científico del proyecto internacional y nacional SI Project VLIR Cybersafe, sobre comportamientos transgresivos digitales y espacios digitales seguros en la comunidad universitaria, y al proyecto nacional «Ciberacoso y violencia sexual digital en adolescentes y jóvenes en entornos escolares de la región central».</p></div>
+    <div class="t-item"><h3>Eventos e investigaciones</h3><p>Estudio sobre el impacto psicológico de la interacción cotidiana con inteligencia artificial en la configuración del yo algorítmico, presentado en el Evento Internacional de Estudiantes de Psicología y en el Congreso Educativo Internacional PGC 2026. Participación en la 52.ª Jornada Científica Estudiantil de la Facultad de Ciencias Sociales y estudio del puesto de trabajo de Técnico de Laboratorio en el Instituto de Biotecnología de las Plantas.</p></div>
+    <div class="t-item"><h3>Reconocimientos</h3><p>Primer lugar en el examen de Premio de Historia de la Psicología y segundo lugar en el de Psicología de la Educación.</p></div>
+    <div class="t-item"><h3>Herramientas propias</h3><p>Creador del Asesor Psicopedagógico, aplicación web de triaje psicopedagógico para docentes, en vivo. Análisis cualitativo con ATLAS.ti y redacción académica en español e inglés.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="ethics">
+    <h2>La línea que no cruzo</h2>
+    <p>No escribo tu tesis ni tu artículo por ti, y no vendo autorías. Tu trabajo es tuyo: yo reviso lo que escribes, te oriento y te devuelvo observaciones para que puedas defender cada línea ante tu tutor y tu tribunal. Esa es la diferencia entre asesoría académica y fraude, y es también lo que hace que tu título valga.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">04</span><h2>Cómo trabajamos</h2></div>
+  <div class="steps">
+    <div class="step"><p class="n">PASO 01</p><p>Me envías tu documento y la guía de tu universidad o revista.</p></div>
+    <div class="step"><p class="n">PASO 02</p><p>Recibes cotización cerrada y fecha de entrega, sin sorpresas.</p></div>
+    <div class="step"><p class="n">PASO 03</p><p>Trabajo por entregas: cada capítulo revisado, tú apruebas y seguimos.</p></div>
+    <div class="step"><p class="n">PASO 04</p><p>Entrega final con control de cambios y versión limpia.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">05</span><h2>Preguntas frecuentes</h2></div>
+  <details><summary>¿Escribes la tesis por mí?</summary><p>No. Reviso lo que escribes y te guío capítulo a capítulo para que el trabajo sea tuyo y puedas defenderlo. Si buscas que alguien lo haga por ti, no soy tu asesor.</p></details>
+  <details><summary>¿Cómo pago desde fuera de Cuba?</summary><p>Con enlace de pago seguro con tarjeta, por entregas y con 50&nbsp;% por adelantado. Para clientes en Cuba, transferencia local. El método se acuerda por escrito antes de empezar.</p></details>
+  <details><summary>¿Mi documento es confidencial?</summary><p>Totalmente. Ningún documento de cliente se comparte, se reutiliza ni se menciona sin tu autorización.</p></details>
+  <details><summary>¿En qué idiomas trabajas?</summary><p>Español e inglés académico, con normas APA 7 y guías específicas de cada universidad o revista.</p></details>
+</section>
+
+<section class="final reveal" id="muestra">
+  <div class="sec-head"><span class="sec-num">06</span><h2>Empecemos por una muestra</h2></div>
+  <p class="lead">Envíame dos páginas de tu trabajo y te devuelvo la revisión sin costo. Ves el nivel antes de pagar nada.</p>
+  <div class="cta-row">
+    <a class="cta" href="https://wa.me/5354893284?text=Hola%2C%20quiero%20la%20muestra%20gratis%20de%20dos%20p%C3%A1ginas">Pedir muestra por WhatsApp</a>
+    <a class="cta ghost" href="mailto:carlosmiguelvaldesrodriguez@gmail.com">Escribir por correo</a>
+  </div>
+</section>
+
+<footer>
+  Carlos Miguel Valdés Rodríguez · Santa Clara, Cuba · <a href="mailto:carlosmiguelvaldesrodriguez@gmail.com">carlosmiguelvaldesrodriguez@gmail.com</a> · WhatsApp +53 5489 3284<br>
+  Atención remota en todo el ámbito hispanohablante. Confidencialidad total sobre tu documento.
+</footer>
+</div>
+<div id="lang-en" lang="en" hidden>
+<header>
+  <p class="kicker">Academic advising · Psychology and social sciences</p>
+  <h1>Your research, <span class="hl">ready to publish</span>. Written by you, polished with rigor.</h1>
+  <p class="lead">I support master's and doctoral students and early-career researchers with methodology, academic writing, APA 7 style and qualitative analysis. Chapter by chapter, with a fixed quote and tracked-changes delivery.</p>
+  <div class="person">
+    <img src="data:image/jpeg;base64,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" alt="Carlos Miguel Valdés Rodríguez">
+    <div>
+      <p class="name">Carlos Miguel Valdés Rodríguez</p>
+      <p class="role">Fourth-year Psychology student · Universidad Central «Marta Abreu» de Las Villas · Santa Clara, Cuba</p>
+    </div>
+  </div>
+  <div class="badges">
+    <span class="badge">Academic index <b>4.82 / 5</b></span>
+    <span class="badge">Published article · <b>Revista Visión SY, 2025</b></span>
+    <span class="badge">Research in a <b>Cuban Ministry of Higher Education</b> project</span>
+    <span class="badge">Member of a university <b>student scientific work group</b></span>
+    <span class="badge">Speaker at the <b>International Psychology Students' Event</b></span>
+    <span class="badge">Speaker at the <b>PGC 2026 International Education Congress</b></span>
+  </div>
+  <div class="cta-row">
+    <a class="cta" href="https://wa.me/5354893284?text=Hello%2C%20I%20would%20like%20a%20quote%20for%20academic%20advising">Get a quote on WhatsApp</a>
+    <a class="cta ghost" href="#sample">Free 2-page sample</a>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">01</span><h2>Services</h2></div>
+  <div class="grid">
+    <div class="card star"><span class="star-tag">Flagship service</span><h3>Citation and reference audit</h3><p>Every citation checked against its real source and against your reference list. I catch fabricated references, wrong DOIs and orphan citations: the error sinking the most theses in the AI era.</p><p class="price">from <b>USD 20</b></p></div>
+    <div class="card"><h3>Chapter review</h3><p>A full read with comments on structure, argumentation, methodology, citations and style, right on your document.</p><p class="price">from <b>USD 15</b></p></div>
+    <div class="card"><h3>Full APA 7 formatting</h3><p>Title page, contents, headings, tables, figures, citations and references to APA 7 or your university's or journal's guidelines.</p><p class="price">from <b>USD 30</b></p></div>
+    <div class="card"><h3>Qualitative analysis</h3><p>Coding and categorization of interviews and focus groups with ATLAS.ti, with a category report and supporting quotations.</p><p class="price">from <b>USD 60</b></p></div>
+    <div class="card"><h3>Instrument design</h3><p>Questionnaires, scales and interview guides with content-validity review and piloting.</p><p class="price">from <b>USD 40</b></p></div>
+    <div class="card"><h3>Journal manuscript</h3><p>Adapting your article to the target journal's guidelines, cover letter and submission preparation.</p><p class="price">from <b>USD 50</b></p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">02</span><h2>Reference prices</h2></div>
+  <table>
+    <tr><th>Service</th><th>From</th></tr>
+    <tr><td>Chapter review or editing</td><td>USD 15</td></tr>
+    <tr><td>Citation and reference audit</td><td>USD 20</td></tr>
+    <tr><td>APA 7 formatting or your institution's guidelines</td><td>USD 30</td></tr>
+    <tr><td>Journal manuscript preparation</td><td>USD 50</td></tr>
+    <tr><td>Qualitative analysis with ATLAS.ti</td><td>USD 60</td></tr>
+    <tr><td>Undergraduate thesis support, by installments</td><td>USD 120</td></tr>
+    <tr><td>Master's thesis support, by installments</td><td>USD 250</td></tr>
+  </table>
+  <p class="note">The final price depends on length, your progress and your deadline. Paid by installments, 50% upfront. A fixed quote at no cost, before we start.</p>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">03</span><h2>Track record</h2></div>
+  <div class="timeline">
+    <div class="t-item"><h3>Scientific publication</h3><p>«Socio-emotional competencies, academic procrastination and perceived self-efficacy in university engineering students», Revista Visión SY (ISSN 1657-4338, vol. 23, no. 2, 2025), linked to the Ministry of Higher Education Sectoral Project «Socio-emotional competencies, creativity and verbal aptitude in adolescents and young people: towards sustainable, quality education» (PS223LH 001-051). Three further manuscripts prepared for international journals, under co-author review and not yet submitted.</p></div>
+    <div class="t-item"><h3>Student scientific group</h3><p>Member of the Student Scientific Work Group «Teaching, Learning and Personal Development in Educational Settings», with presentations and exchange with students and faculty during the university's anniversary weeks.</p></div>
+    <div class="t-item"><h3>Research projects</h3><p>I was linked to the scientific group of the international and national SI Project VLIR Cybersafe, on digital transgressive behavior and safe digital spaces in the university community, and to the national project «Cyberbullying and digital sexual violence among adolescents and young people in school settings in the central region».</p></div>
+    <div class="t-item"><h3>Events and research</h3><p>Study on the psychological impact of everyday interaction with artificial intelligence on the configuration of the algorithmic self, presented at the International Psychology Students' Event and at the PGC 2026 International Education Congress. Participation in the 52nd Student Scientific Conference of the Faculty of Social Sciences, and a job study of the Laboratory Technician position at the Plant Biotechnology Institute.</p></div>
+    <div class="t-item"><h3>Recognition</h3><p>First place in the History of Psychology prize exam and second place in the Educational Psychology prize exam.</p></div>
+    <div class="t-item"><h3>Tools of my own</h3><p>Creator of the Asesor Psicopedagógico, a live web app for psychopedagogical triage for teachers. Qualitative analysis with ATLAS.ti and academic writing in Spanish and English.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="ethics">
+    <h2>The line I do not cross</h2>
+    <p>I do not write your thesis or your article for you, and I do not sell authorships. Your work is yours: I review what you write, guide you and return observations so you can defend every line before your advisor and your committee. That is the difference between academic advising and fraud, and it is also what makes your degree worth something.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">04</span><h2>How we work</h2></div>
+  <div class="steps">
+    <div class="step"><p class="n">STEP 01</p><p>You send me your document and your university's or journal's guidelines.</p></div>
+    <div class="step"><p class="n">STEP 02</p><p>You receive a fixed quote and a delivery date, no surprises.</p></div>
+    <div class="step"><p class="n">STEP 03</p><p>Work by installments: each chapter reviewed, you approve, we continue.</p></div>
+    <div class="step"><p class="n">STEP 04</p><p>Final delivery with tracked changes and a clean version.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="sec-head"><span class="sec-num">05</span><h2>Frequently asked questions</h2></div>
+  <details><summary>Will you write my thesis for me?</summary><p>No. I review what you write and guide you chapter by chapter so the work is yours and you can defend it. If you are looking for someone to do it for you, I am not your advisor.</p></details>
+  <details><summary>How do I pay from outside Cuba?</summary><p>With a secure card payment link, by installments and with 50% upfront. For clients in Cuba, local transfer. The method is agreed in writing before we start.</p></details>
+  <details><summary>Is my document confidential?</summary><p>Completely. No client document is shared, reused or mentioned without your authorization.</p></details>
+  <details><summary>What languages do you work in?</summary><p>Spanish and academic English, with APA 7 style and each university's or journal's specific guidelines.</p></details>
+</section>
+
+<section class="final reveal" id="sample">
+  <div class="sec-head"><span class="sec-num">06</span><h2>Let us start with a sample</h2></div>
+  <p class="lead">Send me two pages of your work and I will return the review at no cost. You see the standard before paying anything.</p>
+  <div class="cta-row">
+    <a class="cta" href="https://wa.me/5354893284?text=Hello%2C%20I%20would%20like%20the%20free%20two-page%20sample">Request the sample on WhatsApp</a>
+    <a class="cta ghost" href="mailto:carlosmiguelvaldesrodriguez@gmail.com">Write by email</a>
+  </div>
+</section>
+
+<footer>
+  Carlos Miguel Valdés Rodríguez · Santa Clara, Cuba · <a href="mailto:carlosmiguelvaldesrodriguez@gmail.com">carlosmiguelvaldesrodriguez@gmail.com</a> · WhatsApp +53 5489 3284<br>
+  Remote support worldwide, in Spanish and English. Complete confidentiality over your document.
+</footer>
+</div>
+</div>
+<div class="sticky-cta">
+  <a class="cta" href="https://wa.me/5354893284?text=Hola%2C%20quiero%20cotizar%20una%20asesor%C3%ADa%20acad%C3%A9mica">Cotizar por WhatsApp</a>
+</div>
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+(function(){
+  var es=document.getElementById('lang-es'),en=document.getElementById('lang-en');
+  var bes=document.getElementById('btn-es'),ben=document.getElementById('btn-en');
+  var sticky=document.querySelector('.sticky-cta a');
+  var titles={es:'Carlos Miguel Valdés Rodríguez — Asesoría académica en psicología',
+              en:'Carlos Miguel Valdés Rodríguez — Academic advising in psychology'};
+  function set(lang){
+    var isEn=lang==='en';
+    es.hidden=isEn; en.hidden=!isEn;
+    bes.setAttribute('aria-pressed',String(!isEn));
+    ben.setAttribute('aria-pressed',String(isEn));
+    document.documentElement.lang=lang;
+    document.title=titles[lang];
+    if(sticky){sticky.textContent=isEn?'Get a quote on WhatsApp':'Cotizar por WhatsApp';}
+    try{localStorage.setItem('asesoria-lang',lang);}catch(e){}
+  }
+  bes.addEventListener('click',function(){set('es')});
+  ben.addEventListener('click',function(){set('en')});
+  var saved=null; try{saved=localStorage.getItem('asesoria-lang');}catch(e){}
+  if(saved==='en'||(!saved&&navigator.language&&navigator.language.toLowerCase().indexOf('es')!==0)){set('en');}
+})();
+</script>
+</body>
+</html>
